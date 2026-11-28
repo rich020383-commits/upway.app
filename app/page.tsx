@@ -126,7 +126,7 @@ const verticales = [
     href: '/salud',
     loginHref: '/login?segment=health',
     insignia: true,
-    imagen: '/Clínica.png',
+    imagen: '/clinica.png',
   },
   {
     id: 'odontologia',
@@ -134,7 +134,7 @@ const verticales = [
     href: '/odontologia',
     loginHref: '/login?segment=odontologia',
     insignia: false,
-    imagen: '/Odontóloga.png',
+    imagen: '/odontologa.png',
   },
   {
     id: 'veterinarias',
@@ -142,7 +142,7 @@ const verticales = [
     href: '/veterinarias',
     loginHref: '/login?segment=veterinarias',
     insignia: false,
-    imagen: '/Veterinaria.png',
+    imagen: '/veterinaria.png',
   },
 ];
 

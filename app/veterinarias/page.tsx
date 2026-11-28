@@ -266,7 +266,7 @@ export default function VeterinariasPage() {
           </div>
           <div className="mt-[20px] flex justify-center">
             <Image
-              src="/Veterinaria.png"
+              src="/veterinaria.png"
               alt="Upway Veterinarias"
               width={600}
               height={300}

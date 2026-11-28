@@ -266,7 +266,7 @@ export default function OdontologiaPage() {
           </div>
           <div className="mt-[20px] flex justify-center">
             <Image
-              src="/Odontóloga.png"
+              src="/odontologa.png"
               alt="Upway Odontología"
               width={600}
               height={300}
