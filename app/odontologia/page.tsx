@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     'agente de voz dental',
     'IA para Odontología',
     'contestar llamadas consultorio dental',
-    'agendar citas dentales automÃ¡ticamente',
-    'calificaciÃ³n de pacientes Odontología',
+    'agendar citas dentales automáticamente',
+    'calificación de pacientes Odontología',
   ],
   alternates: { canonical: '/odontologia' },
   openGraph: {
@@ -53,7 +53,7 @@ const problemas = [
   },
   {
     title: 'El 62% de las llamadas llega fuera de horario',
-    text: 'Noche, madrugada o fin de semana: si depende solo de recepciÃ³n humana, ese paciente espera hasta el lunes o se enfÃ­a. Es un hueco estructural del consultorio.',
+    text: 'Noche, madrugada o fin de semana: si depende solo de recepción humana, ese paciente espera hasta el lunes o se enfÃ­a. Es un hueco estructural del consultorio.',
     icon: PhoneIncoming,
   },
   {
@@ -63,7 +63,7 @@ const problemas = [
   },
   {
     title: 'El dato clÃ­nico queda suelto',
-    text: 'TelÃ©fono, motivo de consulta y tratamiento pendiente quedan en papel o en la cabeza de la recepcionista. Sin rastro, sin auditorÃ­a, sin historia clÃ­nica digital.',
+    text: 'Teléfono, motivo de consulta y tratamiento pendiente quedan en papel o en la cabeza de la recepcionista. Sin rastro, sin auditorÃ­a, sin historia clÃ­nica digital.',
     icon: ShieldCheck,
   },
 ];
@@ -76,12 +76,12 @@ const capacidad = [
   },
   {
     title: 'Califica el motivo de consulta',
-    text: 'Toma tipo de tratamiento (limpieza, ortodoncia, implante, urgencia), disponibilidad y urgencia según los criterios que tÃº definas, antes de pasar el dato a la recepciÃ³n.',
+    text: 'Toma tipo de tratamiento (limpieza, ortodoncia, implante, urgencia), disponibilidad y urgencia según los criterios que tú definas, antes de pasar el dato a la recepción.',
     icon: FileText,
   },
   {
     title: 'Agenda sobre tu agenda real',
-    text: 'Coordina la cita sobre tu disponibilidad, aparta el cupo mientras habla y envÃ­a la confirmaciÃ³n al paciente.',
+    text: 'Coordina la cita sobre tu disponibilidad, aparta el cupo mientras habla y envÃ­a la confirmación al paciente.',
     icon: CalendarCheck2,
   },
   {
@@ -104,18 +104,18 @@ const capacidad = [
 const casos = [
   { de: 'Dolor de muela a las 11 p. m.', a: 'Cita de urgencia agendada para maÃ±ana' },
   { de: 'Consulta por limpieza', a: 'Paciente calificado con tipo de tratamiento y hora' },
-  { de: 'Paciente que no confirma', a: 'Cita reagendada sin fricciÃ³n' },
+  { de: 'Paciente que no confirma', a: 'Cita reagendada sin fricción' },
   { de: 'Pregunta por implantes', a: 'Ficha lista para el odontólogo' },
 ];
 
 const captura = [
   {
-    title: 'CatÃ¡logos cerrados, nunca texto libre',
+    title: 'Catálogos cerrados, nunca texto libre',
     text: 'Tipo de tratamiento, zona de la boca y rango de presupuesto se eligen de listas. Si un dato no es claro, Sophie vuelve a preguntar: no lo adivina.',
   },
   {
-    title: 'Doble confirmaciÃ³n con el paciente',
-    text: 'El telÃ©fono se relee en la llamada y el motivo de consulta se repite antes de agendar. Cada correcciÃ³n queda registrada con evidencia.',
+    title: 'Doble confirmación con el paciente',
+    text: 'El teléfono se relee en la llamada y el motivo de consulta se repite antes de agendar. Cada corrección queda registrada con evidencia.',
   },
   {
     title: 'AuditorÃ­a con usuario, rol, fecha y hora',
@@ -126,22 +126,22 @@ const captura = [
 const panelDatos = [
   {
     title: 'Historial por llamada',
-    text: 'Cada contacto con su grabaciÃ³n, su transcripciÃ³n y los datos que dejÃ³ el paciente.',
+    text: 'Cada contacto con su grabación, su transcripción y los datos que dejó el paciente.',
     icon: FileText,
   },
   {
-    title: 'ExportaciÃ³n estructurada',
-    text: 'Consolidado descargable para cargar en tu historia clÃ­nica digital o software de gestiÃ³n.',
+    title: 'Exportación estructurada',
+    text: 'Consolidado descargable para cargar en tu historia clÃ­nica digital o software de gestión.',
     icon: LayoutDashboard,
   },
   {
     title: 'Datos conformes',
-    text: 'CatÃ¡logos cerrados, doble confirmaciÃ³n y evidencia de cada cambio en el dato del paciente.',
+    text: 'Catálogos cerrados, doble confirmación y evidencia de cada cambio en el dato del paciente.',
     icon: BadgeCheck,
   },
   {
     title: 'Estados y seguimiento',
-    text: 'Nuevo, contactado, cita agendada, asistiÃ³, faltÃ³ y pendiente de decisiÃ³n.',
+    text: 'Nuevo, contactado, cita agendada, asistió, faltó y pendiente de decisión.',
     icon: CalendarDays,
   },
 ];
@@ -153,19 +153,19 @@ const aporte = [
   },
   {
     title: 'Citas que sÃ­ ocurren',
-    text: 'ConfirmaciÃ³n y recordatorios sobre la misma agenda, sin llamadas manuales del equipo.',
+    text: 'Confirmación y recordatorios sobre la misma agenda, sin llamadas manuales del equipo.',
   },
   {
     title: 'El odontólogo llega con contexto',
-    text: 'Motivo, tratamiento y urgencia ya estÃ¡n escritos antes del primer contacto humano.',
+    text: 'Motivo, tratamiento y urgencia ya están escritos antes del primer contacto humano.',
   },
   {
     title: 'Menos trabajo administrativo',
-    text: 'El dato llega estructurado a tu sistema: tu equipo deja de retranscribir y de perseguir hojas de cÃ¡lculo.',
+    text: 'El dato llega estructurado a tu sistema: tu equipo deja de retranscribir y de perseguir hojas de cálculo.',
   },
   {
     title: 'Seguridad y trazabilidad',
-    text: 'Cada acceso y cada correcciÃ³n con usuario, rol, fecha y hora.',
+    text: 'Cada acceso y cada corrección con usuario, rol, fecha y hora.',
   },
 ];
 
@@ -173,7 +173,7 @@ const segmentos = [
   { title: 'Odontología general', icon: Home },
   { title: 'Ortodoncia', icon: MapPin },
   { title: 'ImplantologÃ­a', icon: Handshake },
-  { title: 'EstÃ©tica dental', icon: LayoutDashboard },
+  { title: 'Estética dental', icon: LayoutDashboard },
   { title: 'OdontopediatrÃ­a', icon: UserCheck },
   { title: 'Urgencias dentales', icon: Wallet },
 ];
@@ -236,7 +236,7 @@ export default function OdontologiaPage() {
             </h1>
             <p className="mt-[22px] max-w-[720px] text-[16px] leading-[1.65] text-[#49698f]">
               Sophie contesta las llamadas de tu consultorio odontológico 24/7, califica al paciente con los criterios que
-              tÃº definas, agenda la cita sobre tu agenda real â€”mientras habla aparta el horarioâ€” y hace seguimiento hasta
+              tú definas, agenda la cita sobre tu agenda real â€”mientras habla aparta el horarioâ€” y hace seguimiento hasta
               dejar el dato listo para tu equipo. Cuando el caso lo pide, escala al odontólogo con todo el contexto.
             </p>
             <div className="my-[26px] flex flex-col gap-3 sm:flex-row">
@@ -251,7 +251,7 @@ export default function OdontologiaPage() {
                 href="/login?segment=odontologia"
                 className="inline-flex items-center justify-center rounded-full border border-[#b8cce3] bg-white px-[23px] py-[14px] text-[13px] font-bold text-[#0c3775] transition hover:bg-slate-50 hover:shadow-[0_22px_48px_rgba(12,55,117,0.22)]"
               >
-                Activar mi operaciÃ³n
+                Activar mi operación
               </Link>
             </div>
             <div className="grid grid-cols-2 gap-[18px] text-[10px] font-semibold uppercase tracking-wide text-[#315982] sm:flex sm:flex-wrap sm:gap-[20px]">
@@ -261,7 +261,7 @@ export default function OdontologiaPage() {
               <span className="flex items-center gap-1.5 text-[#0ba9a9]"><UserCheck className="h-3.5 w-3.5" /> Escalamiento a tu odontólogo</span>
             </div>
             <p className="mt-[22px] max-w-[720px] text-[13px] font-medium leading-[1.6] text-[#55718f]">
-              ImplementaciÃ³n white-glove: Upway conecta la voz dedicada y la deja operando. TÃº no tocas consolas ni tokens.
+              Implementación white-glove: Upway conecta la voz dedicada y la deja operando. Tú no tocas consolas ni tokens.
             </p>
           </div>
           <div className="mt-[20px] flex justify-center">
@@ -279,7 +279,7 @@ export default function OdontologiaPage() {
         <section className="py-[30px] md:py-[45px]">
           <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Lo que se pierde cuando nadie contesta</div>
           <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-1.5px] md:text-[35px]">
-            El paciente ya estÃ¡ llamando. El problema es cuÃ¡ndo se responde.
+            El paciente ya está llamando. El problema es cuándo se responde.
           </h2>
           <div className="mt-[30px] grid grid-cols-1 gap-[15px] sm:grid-cols-2 lg:grid-cols-4">
             {problemas.map(({ title, text, icon: Icon }) => (
@@ -347,13 +347,13 @@ export default function OdontologiaPage() {
                 El dato del paciente, correcto desde el primer contacto.
               </h2>
               <p className="font-medium leading-[1.6] text-white/85">
-                La mayorÃ­a de las citas dentales que se pierden nacen de datos mal tomados: un telÃ©fono incompleto, un
-                motivo de consulta dicho de memoria, un tratamiento anotado a mano. Sophie captura el dato con catÃ¡logos
-                cerrados sobre tu operaciÃ³n real â€”tipo de tratamiento, zona de la boca, urgenciaâ€”, confirma cada dato con
-                el paciente y deja evidencia trazable de cada correcciÃ³n.
+                La mayorÃ­a de las citas dentales que se pierden nacen de datos mal tomados: un teléfono incompleto, un
+                motivo de consulta dicho de memoria, un tratamiento anotado a mano. Sophie captura el dato con catálogos
+                cerrados sobre tu operación real â€”tipo de tratamiento, zona de la boca, urgenciaâ€”, confirma cada dato con
+                el paciente y deja evidencia trazable de cada corrección.
               </p>
               <p className="mt-[14px] text-[13px] font-medium leading-[1.6] text-white/80">
-                Tu consulta conserva el diagnÃ³stico y el tratamiento; Upway garantiza que el dato capturado llegue
+                Tu consulta conserva el diagnóstico y el tratamiento; Upway garantiza que el dato capturado llegue
                 estructurado, validado y auditable a tu historia clÃ­nica digital.
               </p>
             </div>
@@ -377,8 +377,8 @@ export default function OdontologiaPage() {
               </h2>
               <p className="font-medium leading-[1.6] text-[#55718f]">
                 La agenda y la captura son nuestras, asÃ­ que todo lo que ocurre en una llamada queda registrado en un panel
-                que tu consulta puede auditar: quiÃ©n llamÃ³, quÃ© buscaba, quÃ© se agendÃ³ y quÃ© se corrigiÃ³. Desde ahÃ­ la
-                informaciÃ³n sale estructurada hacia tu software de gestiÃ³n o historia clÃ­nica digital.
+                que tu consulta puede auditar: quién llamó, qué buscaba, qué se agendó y qué se corrigió. Desde ahÃ­ la
+                información sale estructurada hacia tu software de gestión o historia clÃ­nica digital.
               </p>
               <div className="mt-[22px] rounded-[18px] border border-[#dce9f4] bg-white p-[18px]">
                 <div className="flex items-center gap-2 text-[12px] font-bold text-[#0d3168]">
@@ -386,11 +386,11 @@ export default function OdontologiaPage() {
                 </div>
                 <p className="mt-[9px] text-[12px] font-medium leading-[1.6] text-[#55718f]">
                   Tu equipo deja de pasar llamadas a mano al sistema. Cada paciente llega con los campos completos,
-                  validados contra catÃ¡logos cerrados y con su historial de cambios.
+                  validados contra catálogos cerrados y con su historial de cambios.
                 </p>
               </div>
               <p className="mt-[16px] text-[12px] font-medium leading-[1.6] text-[#64809c]">
-                Upway responde por el dato capturado, validado y auditable que entrega. El diagnÃ³stico, el tratamiento y el
+                Upway responde por el dato capturado, validado y auditable que entrega. El diagnóstico, el tratamiento y el
                 cierre siguen a cargo de tu equipo clÃ­nico.
               </p>
             </div>
@@ -424,26 +424,26 @@ export default function OdontologiaPage() {
             <div className="rounded-[14px] border border-[#e0edf6] bg-white p-[14px]">
               <div className="mb-[10px] text-[10px] font-bold uppercase tracking-wide text-[#7b93ab]">Paciente conforme</div>
               <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
-                <b className="text-[#0d3168]">Paciente:</b> MarÃ­a GÃ³mez
+                <b className="text-[#0d3168]">Paciente:</b> MarÃ­a Gómez
               </p>
               <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
                 <b className="text-[#0d3168]">Tratamiento:</b> Limpieza dental · <b className="text-[#0d3168]">Urgencia:</b> Esta semana
               </p>
               <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
-                <b className="text-[#0d3168]">TelÃ©fono:</b> +57 300 123 4567
+                <b className="text-[#0d3168]">Teléfono:</b> +57 300 123 4567
               </p>
               <p className="my-[6px] rounded-[8px] border border-[#d7f5f2] bg-[#e7fbfa] p-[7px_9px] text-[10px] font-semibold text-[#0d8a88]">
                 âœ“ Cita agendada · jueves 10:00am · odontólogo asignado
               </p>
             </div>
             <p className="mt-[12px] text-[11px] font-medium leading-[1.6] text-[#64809c]">
-              Cada campo se capturÃ³ con catÃ¡logo cerrado, se confirmÃ³ en la llamada y quedÃ³ auditado con fecha y hora.
+              Cada campo se capturó con catálogo cerrado, se confirmó en la llamada y quedó auditado con fecha y hora.
             </p>
           </div>
           <div>
             <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Beneficios reales para tu consulta</div>
             <h2 className="font-display mb-[18px] text-[35px] font-extrabold leading-[1.12] tracking-[-1.5px] text-[#0d3168]">
-              Una soluciÃ³n pensada en la operaciÃ³n odontolÃ³gica.
+              Una solución pensada en la operación odontológica.
             </h2>
             <div className="grid grid-cols-1 gap-[25px] sm:grid-cols-2">
               {aporte.map(({ title, text }) => (
@@ -460,11 +460,11 @@ export default function OdontologiaPage() {
           <div className="mx-auto max-w-[1180px]">
             <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Segmentos que atendemos</div>
             <h2 className="font-display mx-auto max-w-[720px] text-[26px] font-extrabold leading-[1.12] tracking-[-1.5px] text-[#0d3168] md:text-[35px]">
-              Distintos tratamientos, la misma atenciÃ³n sin huecos.
+              Distintos tratamientos, la misma atención sin huecos.
             </h2>
             <p className="mx-auto mt-[16px] max-w-[680px] text-[13px] font-medium leading-[1.7] text-[#55718f]">
-              Sophie se configura con la operaciÃ³n real de tu consulta: sus tratamientos, sus horarios, sus reglas de
-              calificaciÃ³n y su forma de agendar. Estos son los modelos con los que trabaja hoy.
+              Sophie se configura con la operación real de tu consulta: sus tratamientos, sus horarios, sus reglas de
+              calificación y su forma de agendar. Estos son los modelos con los que trabaja hoy.
             </p>
             <div className="mt-[32px] grid grid-cols-1 gap-[15px] sm:grid-cols-2 lg:grid-cols-3">
               {segmentos.map(({ title, icon: Icon }) => (
@@ -489,18 +489,18 @@ export default function OdontologiaPage() {
                 <ShieldCheck className="h-4 w-4" />
               </span>
               <div>
-                <h3 className="mb-[8px] text-[13px] font-bold text-[#0d3168]">Basado en buenas prÃ¡cticas del sector dental</h3>
+                <h3 className="mb-[8px] text-[13px] font-bold text-[#0d3168]">Basado en buenas prácticas del sector dental</h3>
                 <p className="text-[12px] font-medium leading-[1.7] text-[#55718f]">
-                  Los principios de esta landing se basan en estÃ¡ndares de atenciÃ³n al paciente en Odontología: respuesta
-                  rÃ¡pida a urgencias, confirmaciÃ³n de citas para reducir inasistencias y trazabilidad del dato clÃ­nico
-                  conforme a la Ley 1581 de protecciÃ³n de datos personales. Upway publicarÃ¡ resultados con datos reales de
+                  Los principios de esta landing se basan en estándares de atención al paciente en Odontología: respuesta
+                  rápida a urgencias, confirmación de citas para reducir inasistencias y trazabilidad del dato clÃ­nico
+                  conforme a la Ley 1581 de protección de datos personales. Upway publicará resultados con datos reales de
                   sus clientes cuando los tenga.
                 </p>
                 <div className="mt-[16px] rounded-[14px] border border-[#dce9f4] bg-white p-[16px]">
-                  <b className="text-[12px] text-[#0d3168]">Hasta dÃ³nde llega nuestra responsabilidad.</b>{' '}
+                  <b className="text-[12px] text-[#0d3168]">Hasta dónde llega nuestra responsabilidad.</b>{' '}
                   <span className="text-[12px] font-medium leading-[1.7] text-[#55718f]">
-                    Upway entrega el dato conforme y auditable â€”quÃ© dijo el paciente, cuÃ¡ndo lo dijo y quÃ© se acordÃ³â€”.
-                    El diagnÃ³stico, el tratamiento y la calificaciÃ³n clÃ­nica final siguen en tu equipo y en tu historia
+                    Upway entrega el dato conforme y auditable â€”qué dijo el paciente, cuándo lo dijo y qué se acordóâ€”.
+                    El diagnóstico, el tratamiento y la calificación clÃ­nica final siguen en tu equipo y en tu historia
                     clÃ­nica digital.
                   </span>
                 </div>
@@ -513,11 +513,11 @@ export default function OdontologiaPage() {
           <div className="rounded-[28px] bg-[linear-gradient(115deg,#103d79,#0b858d)] p-[30px] text-white md:p-[46px]">
             <small className="mb-[10px] block text-[13px] font-semibold text-[#50e1d5]">Sophie en tu consulta dental</small>
             <h2 className="font-display max-w-[680px] text-[26px] font-extrabold leading-[1.2] md:text-[32px]">
-              Â¿QuÃ© podrÃ­a hacer Sophie dentro de <em className="not-italic text-[#50e1d5]">tu operaciÃ³n odontolÃ³gica?</em>
+              Â¿Qué podrÃ­a hacer Sophie dentro de <em className="not-italic text-[#50e1d5]">tu operación odontológica?</em>
             </h2>
             <p className="mt-[14px] max-w-[620px] text-[13px] font-medium leading-[1.7] text-white/85">
-              CuÃ©ntanos tu consulta y te mostramos el flujo concreto: quÃ© responde Sophie, quÃ© agenda, cuÃ¡ndo escala a tu
-              odontólogo y quÃ© queda registrado.
+              Cuéntanos tu consulta y te mostramos el flujo concreto: qué responde Sophie, qué agenda, cuándo escala a tu
+              odontólogo y qué queda registrado.
             </p>
             <div className="mt-[24px] flex flex-col gap-3 sm:flex-row">
               <Link
