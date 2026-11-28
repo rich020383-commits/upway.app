@@ -264,6 +264,16 @@ export default function VeterinariasPage() {
               Implementación white-glove: Upway conecta la voz dedicada y la deja operando. Tú no tocas consolas ni tokens.
             </p>
           </div>
+          <div className="mt-[20px] flex justify-center">
+            <Image
+              src="/Veterinaria.png"
+              alt="Upway Veterinarias"
+              width={600}
+              height={300}
+              quality={90}
+              className="w-full max-w-[600px] rounded-[30px] block shadow-[0_20px_50px_rgba(11,169,169,0.25)]"
+            />
+          </div>
         </section>
 
         <section className="py-[30px] md:py-[45px]">

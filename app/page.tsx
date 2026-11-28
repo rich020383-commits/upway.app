@@ -126,7 +126,7 @@ const verticales = [
     href: '/salud',
     loginHref: '/login?segment=health',
     insignia: true,
-    imagen: '/salud-upway.png',
+    imagen: '/Clínica.png',
   },
   {
     id: 'odontologia',
@@ -134,7 +134,7 @@ const verticales = [
     href: '/odontologia',
     loginHref: '/login?segment=odontologia',
     insignia: false,
-    imagen: '/hero-doctora.png',
+    imagen: '/Odontóloga.png',
   },
   {
     id: 'veterinarias',
@@ -142,7 +142,7 @@ const verticales = [
     href: '/veterinarias',
     loginHref: '/login?segment=veterinarias',
     insignia: false,
-    imagen: '/hero-doctora.png',
+    imagen: '/Veterinaria.png',
   },
 ];
 
