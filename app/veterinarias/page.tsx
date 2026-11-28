@@ -1,0 +1,533 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import Image from 'next/image';
+import {
+  ArrowRight,
+  BadgeCheck,
+  CalendarCheck2,
+  CalendarDays,
+  Clock,
+  Database,
+  FileText,
+  Handshake,
+  Home,
+  LayoutDashboard,
+  MapPin,
+  PhoneCall,
+  PhoneIncoming,
+  ShieldCheck,
+  Target,
+  Timer,
+  TrendingUp,
+  UserCheck,
+  Wallet,
+} from 'lucide-react';
+import Footer from '@/components/Footer';
+
+export const metadata: Metadata = {
+  title: 'Sophie para veterinarias — atiende, califica y agenda citas veterinarias 24/7 | Upway',
+  description:
+    'Sophie contesta las llamadas de tu clínica veterinaria 24/7, califica al tutor, agenda la cita sobre tu agenda real y hace seguimiento. Datos conformes y auditables, listos para tu historia clínica veterinaria.',
+  keywords: [
+    'agente de voz veterinario',
+    'IA para veterinarias',
+    'contestar llamadas clínica veterinaria',
+    'agendar citas veterinarias automáticamente',
+    'calificación de tutores veterinaria',
+  ],
+  alternates: { canonical: '/veterinarias' },
+  openGraph: {
+    title: 'Sophie para veterinarias — atiende, califica y agenda citas veterinarias 24/7',
+    description:
+      'Agente de voz con IA que contesta a tus tutores 24/7, califica con tus criterios, agenda la cita y deja el dato listo y auditable para tu equipo.',
+    url: '/veterinarias',
+    type: 'website',
+  },
+};
+
+const problemas = [
+  {
+    title: 'La cita se pierde en el primer timbre',
+    text: 'Si nadie contesta cuando el tutor llama por una urgencia o una vacuna, se va con la competencia. Cada llamada sin respuesta es un paciente que deja de atenderse.',
+    icon: PhoneCall,
+  },
+  {
+    title: 'El 62% de las llamadas llega fuera de horario',
+    text: 'Noche, madrugada o fin de semana: si depende solo de recepción humana, ese tutor espera hasta el lunes o se enfía. Es un hueco estructural de la clínica veterinaria.',
+    icon: PhoneIncoming,
+  },
+  {
+    title: 'Citas que se olvidan o se cruzan',
+    text: 'Agendar por WhatsApp o notas sueltas termina en citas solapadas, tutores que no aparecen y agenda vacía en los huecos.',
+    icon: CalendarCheck2,
+  },
+  {
+    title: 'El dato clínico queda suelto',
+    text: 'Teléfono, mascota, vacunas y tratamiento pendiente quedan en papel o en la cabeza de la recepcionista. Sin rastro, sin auditoría, sin historia clínica veterinaria digital.',
+    icon: ShieldCheck,
+  },
+];
+
+const capacidad = [
+  {
+    title: 'Atiende la línea veterinaria',
+    text: 'Responde las llamadas entrantes 24/7 con voz natural, retoma el hilo de cada tutor y nunca deja el tono ocupado.',
+    icon: PhoneCall,
+  },
+  {
+    title: 'Califica el motivo de consulta',
+    text: 'Toma tipo de servicio (consulta, vacuna, cirugía, urgencia), especie y urgencia según los criterios que tú definas, antes de pasar el dato a la recepción.',
+    icon: FileText,
+  },
+  {
+    title: 'Agenda sobre tu agenda real',
+    text: 'Coordina la cita sobre tu disponibilidad, aparta el cupo mientras habla y envía la confirmación al tutor.',
+    icon: CalendarCheck2,
+  },
+  {
+    title: 'Confirma y recuerda',
+    text: 'Envía recordatorios previos a la cita, confirma asistencia y reagenda cuando el tutor no aparece.',
+    icon: Clock,
+  },
+  {
+    title: 'Escala a tu equipo',
+    text: 'Cuando el caso lo pide (urgencia, presupuesto, cambio de plan), transfiere a tu recepcionista o veterinario con todo el contexto.',
+    icon: UserCheck,
+  },
+  {
+    title: 'Deja trazabilidad',
+    text: 'Cada llamada queda registrada con usuario, rol, fecha y hora: auditable y conforme al tratamiento de datos.',
+    icon: ShieldCheck,
+  },
+];
+
+const casos = [
+  { de: 'Urgencia a las 11 p. m.', a: 'Cita de urgencia agendada para mañana' },
+  { de: 'Consulta de vacuna', a: 'Tutor calificado con especie y hora' },
+  { de: 'Tutor que no confirma', a: 'Cita reagendada sin fricción' },
+  { de: 'Pregunta por cirugía', a: 'Ficha lista para el veterinario' },
+];
+
+const captura = [
+  {
+    title: 'Catálogos cerrados, nunca texto libre',
+    text: 'Tipo de servicio, especie y rango de presupuesto se eligen de listas. Si un dato no es claro, Sophie vuelve a preguntar: no lo adivina.',
+  },
+  {
+    title: 'Doble confirmación con el tutor',
+    text: 'El teléfono se relee en la llamada y el motivo de consulta se repite antes de agendar. Cada corrección queda registrada con evidencia.',
+  },
+  {
+    title: 'Auditoría con usuario, rol, fecha y hora',
+    text: 'Cada acceso y cada ajuste sobre el dato del tutor y la mascota quedan trazados, con tratamiento de datos bajo la Ley 1581 y encargo registrado.',
+  },
+];
+
+const panelDatos = [
+  {
+    title: 'Historial por llamada',
+    text: 'Cada contacto con su grabación, su transcripción y los datos que dejó el tutor.',
+    icon: FileText,
+  },
+  {
+    title: 'Exportación estructurada',
+    text: 'Consolidado descargable para cargar en tu historia clínica veterinaria o software de gestión.',
+    icon: LayoutDashboard,
+  },
+  {
+    title: 'Datos conformes',
+    text: 'Catálogos cerrados, doble confirmación y evidencia de cada cambio en el dato del tutor y la mascota.',
+    icon: BadgeCheck,
+  },
+  {
+    title: 'Estados y seguimiento',
+    text: 'Nuevo, contactado, cita agendada, asistió, faltó y pendiente de decisión.',
+    icon: CalendarDays,
+  },
+];
+
+const aporte = [
+  {
+    title: 'Ningún tutor se queda sin respuesta',
+    text: 'Cada llamada entrante se atiende, a cualquier hora y en temporada alta.',
+  },
+  {
+    title: 'Citas que sí ocurren',
+    text: 'Confirmación y recordatorios sobre la misma agenda, sin llamadas manuales del equipo.',
+  },
+  {
+    title: 'El veterinario llega con contexto',
+    text: 'Especie, motivo y urgencia ya están escritos antes del primer contacto humano.',
+  },
+  {
+    title: 'Menos trabajo administrativo',
+    text: 'El dato llega estructurado a tu sistema: tu equipo deja de retranscribir y de perseguir hojas de cálculo.',
+  },
+  {
+    title: 'Seguridad y trazabilidad',
+    text: 'Cada acceso y cada corrección con usuario, rol, fecha y hora.',
+  },
+];
+
+const segmentos = [
+  { title: 'Clínica veterinaria general', icon: Home },
+  { title: 'Cirugía veterinaria', icon: MapPin },
+  { title: 'Vacunación y prevención', icon: Handshake },
+  { title: 'Urgencias veterinarias', icon: LayoutDashboard },
+  { title: 'Medicina felina', icon: UserCheck },
+  { title: 'Medicina canina', icon: Wallet },
+];
+
+export default function VeterinariasPage() {
+  return (
+    <main className="min-h-screen bg-white font-sans text-[#0d3168] selection:bg-[#11b7b1] selection:text-white">
+      <header className="sticky top-0 z-50 border-b border-[#edf3f8] bg-white/90 backdrop-blur-md">
+        <div className="upway-topbar mx-auto flex w-full max-w-[1180px] items-center justify-between px-5 md:px-[5%]">
+          <Link href="/" className="flex items-center gap-3" aria-label="Volver a Upway">
+            <span className="inline-flex items-center overflow-hidden rounded-2xl bg-black px-4 py-2 shadow-lg">
+              <Image
+                src="/upway.png"
+                alt="Upway"
+                width={1000}
+                height={667}
+                quality={90}
+                sizes="160px"
+                className="h-7 w-auto object-contain md:h-8"
+              />
+            </span>
+            <span className="hidden text-[13px] font-bold tracking-[-0.4px] text-[#0ba9a9] sm:inline">
+              Veterinarias
+            </span>
+          </Link>
+          <div className="flex items-center gap-2">
+            <Link
+              href="/veterinarias/caso"
+              className="inline-flex items-center gap-2 rounded-full border border-[#b8cce3] bg-white px-4 py-2 text-[12px] font-bold text-[#0c3775] transition hover:border-[#9fc6ee]"
+            >
+              <FileText className="h-3.5 w-3.5" />
+              Mi caso
+            </Link>
+            <Link
+              href="/"
+              className="hidden rounded-full border border-[#dce9f4] bg-white px-4 py-2 text-[12px] font-bold text-[#0d3168] transition hover:border-[#9fc6ee] lg:inline-flex"
+            >
+              Volver a Upway
+            </Link>
+            <Link
+              href="/veterinarias/precios"
+              className="inline-flex items-center gap-2 rounded-full bg-[#0c3775] px-[18px] py-[10px] text-[12px] font-bold text-white shadow-md transition hover:bg-[#092a5c] md:px-[23px] md:text-[13px]"
+            >
+              Ver planes
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+        </div>
+      </header>
+
+      <div className="mx-auto w-full max-w-[1180px] px-5 md:px-[5%]">
+        <section className="relative bg-[radial-gradient(circle_at_80%_20%,_#e8fbfa,_transparent_45%)] pb-[35px] pt-[45px] md:pb-[45px] md:pt-[70px]">
+          <div className="max-w-[860px]">
+            <div className="mb-[17px] inline-flex items-center gap-2 rounded-full border border-[#bfe9e6] bg-[#effbfa] px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#0d8a88]">
+              Sophie · Empleado Digital de voz · Veterinarias
+            </div>
+            <h1 className="font-display text-[35px] font-extrabold leading-[1.06] tracking-[-2px] md:text-[52px] md:tracking-[-2.6px]">
+              Ninguna mascota se queda sin atención.{' '}
+              <em className="not-italic text-[#11b4b0]">Atiende, califica y agenda citas veterinarias.</em>
+            </h1>
+            <p className="mt-[22px] max-w-[720px] text-[16px] leading-[1.65] text-[#49698f]">
+              Sophie contesta las llamadas de tu clínica veterinaria 24/7, califica al tutor con los criterios que tú
+              definas, agenda la cita sobre tu agenda real —mientras habla aparta el horario— y hace seguimiento hasta
+              dejar el dato listo para tu equipo. Cuando el caso lo pide, escala al veterinario con todo el contexto.
+            </p>
+            <div className="my-[26px] flex flex-col gap-3 sm:flex-row">
+              <Link
+                href="/veterinarias/precios"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#0c3775] px-[23px] py-[14px] text-[13px] font-bold text-white transition hover:bg-[#092a5c] hover:shadow-[0_22px_48px_rgba(12,55,117,0.42)]"
+              >
+                Ver planes y precios
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href="/login?segment=veterinarias"
+                className="inline-flex items-center justify-center rounded-full border border-[#b8cce3] bg-white px-[23px] py-[14px] text-[13px] font-bold text-[#0c3775] transition hover:bg-slate-50 hover:shadow-[0_22px_48px_rgba(12,55,117,0.22)]"
+              >
+                Activar mi operación
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 gap-[18px] text-[10px] font-semibold uppercase tracking-wide text-[#315982] sm:flex sm:flex-wrap sm:gap-[20px]">
+              <span className="flex items-center gap-1.5 text-[#0ba9a9]"><PhoneCall className="h-3.5 w-3.5" /> Voz IA 24/7</span>
+              <span className="flex items-center gap-1.5 text-[#0ba9a9]"><CalendarCheck2 className="h-3.5 w-3.5" /> Agenda sobre tu clínica</span>
+              <span className="flex items-center gap-1.5 text-[#0ba9a9]"><ShieldCheck className="h-3.5 w-3.5" /> Datos conformes y auditables</span>
+              <span className="flex items-center gap-1.5 text-[#0ba9a9]"><UserCheck className="h-3.5 w-3.5" /> Escalamiento a tu veterinario</span>
+            </div>
+            <p className="mt-[22px] max-w-[720px] text-[13px] font-medium leading-[1.6] text-[#55718f]">
+              Implementación white-glove: Upway conecta la voz dedicada y la deja operando. Tú no tocas consolas ni tokens.
+            </p>
+          </div>
+        </section>
+
+        <section className="py-[30px] md:py-[45px]">
+          <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Lo que se pierde cuando nadie contesta</div>
+          <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-1.5px] md:text-[35px]">
+            El tutor ya está llamando. El problema es cuándo se responde.
+          </h2>
+          <div className="mt-[30px] grid grid-cols-1 gap-[15px] sm:grid-cols-2 lg:grid-cols-4">
+            {problemas.map(({ title, text, icon: Icon }) => (
+              <div
+                key={title}
+                className="rounded-[17px] border border-[#e0edf6] bg-white p-[20px] shadow-[0_8px_25px_#153f6810] transition hover:-translate-y-1 hover:border-[#9fc6ee] hover:shadow-[0_12px_30px_#153f6820]"
+              >
+                <span className="grid h-[34px] w-[34px] place-items-center rounded-full bg-[#e7fbfa] text-[#079fa0]">
+                  <Icon className="h-4 w-4" />
+                </span>
+                <h3 className="my-[15px] mb-[7px] text-[14px] font-bold text-[#0d3168]">{title}</h3>
+                <p className="text-[12px] font-medium leading-[1.6] text-[#55718f]">{text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="py-[30px] md:py-[45px]">
+          <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Capacidad operativa</div>
+          <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-1.5px] md:text-[35px]">
+            Sophie no solo responde. Trabaja.
+          </h2>
+          <div className="mt-[30px] grid grid-cols-1 gap-[15px] sm:grid-cols-2 lg:grid-cols-3">
+            {capacidad.map(({ title, text, icon: Icon }) => (
+              <div
+                key={title}
+                className="rounded-[17px] border border-[#e0edf6] bg-white p-[22px] shadow-[0_8px_25px_#153f6810] transition hover:-translate-y-1 hover:border-[#9fc6ee] hover:shadow-[0_12px_30px_#153f6820]"
+              >
+                <div className="flex items-center gap-3">
+                  <span className="grid h-[34px] w-[34px] place-items-center rounded-full bg-[#e7fbfa] text-[#079fa0]">
+                    <Icon className="h-4 w-4" />
+                  </span>
+                  <h3 className="text-[13px] font-bold uppercase tracking-[0.06em] text-[#0d3168]">{title}</h3>
+                </div>
+                <p className="mt-[13px] text-[12px] font-medium leading-[1.6] text-[#55718f]">{text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="py-[30px] md:py-[45px]">
+          <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Del mensaje a la cita</div>
+          <h2 className="font-display text-[26px] font-extrabold leading-[1.12] tracking-[-1.5px] md:text-[35px]">
+            Una llamada puede convertirse en:
+          </h2>
+          <div className="mt-[30px] grid gap-[12px] md:grid-cols-2">
+            {casos.map(({ de, a }) => (
+              <div
+                key={de}
+                className="flex flex-wrap items-center justify-between gap-3 rounded-[17px] border border-[#e0edf6] bg-white px-[20px] py-[16px] shadow-[0_8px_25px_#153f6810]"
+              >
+                <span className="text-[12px] font-medium text-[#64809c]">{de}</span>
+                <ArrowRight className="h-4 w-4 shrink-0 text-[#0ba9a9]" />
+                <span className="text-right text-[12px] font-bold text-[#0d3168]">{a}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="captura" className="my-[30px] rounded-[30px] bg-[linear-gradient(120deg,#0d3168,#0b6a72)] p-[30px] text-white md:my-[50px] md:p-[55px]">
+          <div className="grid grid-cols-1 items-start gap-[45px] lg:grid-cols-[1.1fr_0.9fr]">
+            <div>
+              <div className="mb-[17px] text-[13px] font-bold text-[#50e1d5]">Captura de datos conforme</div>
+              <h2 className="font-display mb-[18px] text-[35px] font-extrabold leading-[1.12] tracking-[-1.5px]">
+                El dato del tutor y la mascota, correcto desde el primer contacto.
+              </h2>
+              <p className="font-medium leading-[1.6] text-white/85">
+                La mayoría de las citas veterinarias que se pierden nacen de datos mal tomados: un teléfono incompleto, una
+                especie dicha de memoria, una vacuna anotada a mano. Sophie captura el dato con catálogos cerrados sobre tu
+                operación real —tipo de servicio, especie, urgencia—, confirma cada dato con el tutor y deja evidencia
+                trazable de cada corrección.
+              </p>
+              <p className="mt-[14px] text-[13px] font-medium leading-[1.6] text-white/80">
+                Tu clínica conserva el diagnóstico y el tratamiento; Upway garantiza que el dato capturado llegue
+                estructurado, validado y auditable a tu historia clínica veterinaria.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 gap-[14px]">
+              {captura.map(({ title, text }) => (
+                <article key={title} className="rounded-[17px] border border-white/15 bg-white/10 p-[18px]">
+                  <h3 className="mb-[6px] text-[14px] font-bold">{title}</h3>
+                  <p className="text-[12px] leading-[1.55] text-white/75">{text}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="panel" className="my-[30px] rounded-[30px] bg-[#f5fbff] p-[30px] md:my-[50px] md:p-[55px]">
+          <div className="grid grid-cols-1 items-start gap-[45px] lg:grid-cols-[0.85fr_1.15fr]">
+            <div>
+              <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Panel de datos auditables</div>
+              <h2 className="font-display mb-[18px] text-[35px] font-extrabold leading-[1.12] tracking-[-1.5px] text-[#0d3168]">
+                El paciente conforme, listo para tu historia clínica veterinaria.
+              </h2>
+              <p className="font-medium leading-[1.6] text-[#55718f]">
+                La agenda y la captura son nuestras, así que todo lo que ocurre en una llamada queda registrado en un panel
+                que tu clínica puede auditar: quién llamó, qué buscaba, qué se agendó y qué se corrigió. Desde ahí la
+                información sale estructurada hacia tu software de gestión o historia clínica veterinaria.
+              </p>
+              <div className="mt-[22px] rounded-[18px] border border-[#dce9f4] bg-white p-[18px]">
+                <div className="flex items-center gap-2 text-[12px] font-bold text-[#0d3168]">
+                  <Database className="h-4 w-4 text-[#0ba9a9]" /> Sin retranscribir
+                </div>
+                <p className="mt-[9px] text-[12px] font-medium leading-[1.6] text-[#55718f]">
+                  Tu equipo deja de pasar llamadas a mano al sistema. Cada tutor llega con los campos completos,
+                  validados contra catálogos cerrados y con su historial de cambios.
+                </p>
+              </div>
+              <p className="mt-[16px] text-[12px] font-medium leading-[1.6] text-[#64809c]">
+                Upway responde por el dato capturado, validado y auditable que entrega. El diagnóstico, el tratamiento y el
+                cierre siguen a cargo de tu equipo clínico veterinario.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 gap-[14px] sm:grid-cols-2">
+              {panelDatos.map(({ title, text, icon: Icon }) => (
+                <article
+                  key={title}
+                  className="rounded-[17px] border border-[#e0edf6] bg-white p-[18px] transition hover:-translate-y-0.5 hover:border-[#9fc6ee] hover:shadow-[0_12px_30px_#153f6820]"
+                >
+                  <span className="grid h-[34px] w-[34px] place-items-center rounded-full bg-[#e7fbfa] text-[#079fa0]">
+                    <Icon className="h-4 w-4" />
+                  </span>
+                  <h3 className="mt-[13px] mb-[6px] text-[13px] font-bold text-[#0d3168]">{title}</h3>
+                  <p className="text-[12px] font-medium leading-[1.6] text-[#55718f]">{text}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="mx-auto my-[55px] grid max-w-[1180px] grid-cols-1 items-center gap-[60px] px-5 md:my-[80px] md:grid-cols-[0.7fr_1.3fr] md:px-[5%]">
+          <div className="rounded-[28px] border border-[#dce9f4] bg-[#f7fbff] p-[22px] shadow-[0_20px_45px_#173e6815]">
+            <div className="mb-[15px] flex items-center justify-between gap-3">
+              <div className="text-[13px] font-extrabold text-[#0d3168]">
+                UPWAY <small className="tracking-[1px] text-[#10a9aa]">VETERINARIAS</small>
+              </div>
+              <span className="rounded-full border border-[#dce9f4] bg-white px-2.5 py-1 text-[9px] font-semibold uppercase tracking-wide text-[#7b93ab]">
+                Vista ilustrativa
+              </span>
+            </div>
+            <div className="rounded-[14px] border border-[#e0edf6] bg-white p-[14px]">
+              <div className="mb-[10px] text-[10px] font-bold uppercase tracking-wide text-[#7b93ab]">Tutor conforme</div>
+              <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
+                <b className="text-[#0d3168]">Tutor:</b> Carlos Ruiz
+              </p>
+              <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
+                <b className="text-[#0d3168]">Mascota:</b> Luna · <b className="text-[#0d3168]">Especie:</b> Perro
+              </p>
+              <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
+                <b className="text-[#0d3168]">Teléfono:</b> +57 300 123 4567
+              </p>
+              <p className="my-[6px] rounded-[8px] border border-[#d7f5f2] bg-[#e7fbfa] p-[7px_9px] text-[10px] font-semibold text-[#0d8a88]">
+                ✓ Cita agendada · jueves 10:00am · veterinario asignado
+              </p>
+            </div>
+            <p className="mt-[12px] text-[11px] font-medium leading-[1.6] text-[#64809c]">
+              Cada campo se capturó con catálogo cerrado, se confirmó en la llamada y quedó auditado con fecha y hora.
+            </p>
+          </div>
+          <div>
+            <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Beneficios reales para tu clínica</div>
+            <h2 className="font-display mb-[18px] text-[35px] font-extrabold leading-[1.12] tracking-[-1.5px] text-[#0d3168]">
+              Una solución pensada en la operación veterinaria.
+            </h2>
+            <div className="grid grid-cols-1 gap-[25px] sm:grid-cols-2">
+              {aporte.map(({ title, text }) => (
+                <article key={title} className="py-[15px]">
+                  <b className="text-[#0d3168]">{title}</b>
+                  <p className="my-[7px] text-[12px] font-medium text-[#55718f]">{text}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="segmentos" className="bg-[#f4faff] px-[5%] py-[55px] md:py-[65px] text-center">
+          <div className="mx-auto max-w-[1180px]">
+            <div className="mb-[17px] text-[13px] font-bold text-[#0ba9a9]">Segmentos que atendemos</div>
+            <h2 className="font-display mx-auto max-w-[720px] text-[26px] font-extrabold leading-[1.12] tracking-[-1.5px] text-[#0d3168] md:text-[35px]">
+              Distintas mascotas, la misma atención sin huecos.
+            </h2>
+            <p className="mx-auto mt-[16px] max-w-[680px] text-[13px] font-medium leading-[1.7] text-[#55718f]">
+              Sophie se configura con la operación real de tu clínica: sus servicios, sus horarios, sus reglas de
+              calificación y su forma de agendar. Estos son los modelos con los que trabaja hoy.
+            </p>
+            <div className="mt-[32px] grid grid-cols-1 gap-[15px] sm:grid-cols-2 lg:grid-cols-3">
+              {segmentos.map(({ title, icon: Icon }) => (
+                <div
+                  key={title}
+                  className="flex items-center gap-3 rounded-[17px] border border-[#e0edf6] bg-white p-[18px] text-left transition hover:-translate-y-0.5 hover:border-[#9fc6ee] hover:shadow-[0_12px_30px_#153f6820]"
+                >
+                  <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-[#e7fbfa] text-[#079fa0]">
+                    <Icon className="h-4 w-4" />
+                  </span>
+                  <span className="text-[13px] font-bold text-[#0d3168]">{title}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="py-[30px] md:py-[45px]">
+          <div className="rounded-[24px] border border-[#e0edf6] bg-[#f7fbff] p-[26px] md:p-[36px]">
+            <div className="flex items-start gap-4">
+              <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-[#e7fbfa] text-[#079fa0]">
+                <ShieldCheck className="h-4 w-4" />
+              </span>
+              <div>
+                <h3 className="mb-[8px] text-[13px] font-bold text-[#0d3168]">Basado en buenas prácticas del sector veterinario</h3>
+                <p className="text-[12px] font-medium leading-[1.7] text-[#55718f]">
+                  Los principios de esta landing se basan en estándares de atención al tutor en clínicas veterinarias:
+                  respuesta rápida a urgencias, confirmación de citas para reducir inasistencias y trazabilidad del dato
+                  clínico conforme a la Ley 1581 de protección de datos personales. Upway publicará resultados con datos
+                  reales de sus clientes cuando los tenga.
+                </p>
+                <div className="mt-[16px] rounded-[14px] border border-[#dce9f4] bg-white p-[16px]">
+                  <b className="text-[12px] text-[#0d3168]">Hasta dónde llega nuestra responsabilidad.</b>{' '}
+                  <span className="text-[12px] font-medium leading-[1.7] text-[#55718f]">
+                    Upway entrega el dato conforme y auditable —qué dijo el tutor, cuándo lo dijo y qué se acordó—.
+                    El diagnóstico, el tratamiento y la calificación clínica final siguen en tu equipo y en tu historia
+                    clínica veterinaria.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="py-[30px] md:py-[45px]">
+          <div className="rounded-[28px] bg-[linear-gradient(115deg,#103d79,#0b858d)] p-[30px] text-white md:p-[46px]">
+            <small className="mb-[10px] block text-[13px] font-semibold text-[#50e1d5]">Sophie en tu clínica veterinaria</small>
+            <h2 className="font-display max-w-[680px] text-[26px] font-extrabold leading-[1.2] md:text-[32px]">
+              ¿Qué podría hacer Sophie dentro de <em className="not-italic text-[#50e1d5]">tu operación veterinaria?</em>
+            </h2>
+            <p className="mt-[14px] max-w-[620px] text-[13px] font-medium leading-[1.7] text-white/85">
+              Cuéntanos tu clínica y te mostramos el flujo concreto: qué responde Sophie, qué agenda, cuándo escala a tu
+              veterinario y qué queda registrado.
+            </p>
+            <div className="mt-[24px] flex flex-col gap-3 sm:flex-row">
+              <Link
+                href="/veterinarias/precios"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-[23px] py-[14px] text-[13px] font-bold text-[#0c3775] transition hover:-translate-y-0.5"
+              >
+                Ver planes y precios
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <Link
+                href="/#contacto"
+                className="inline-flex items-center justify-center rounded-full border border-white/50 px-[23px] py-[14px] text-[13px] font-bold text-white transition hover:bg-white/10"
+              >
+                Hablar con Upway
+              </Link>
+            </div>
+          </div>
+        </section>
+      </div>
+      <Footer />
+    </main>
+  );
+}

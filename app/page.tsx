@@ -129,20 +129,20 @@ const verticales = [
     imagen: '/salud-upway.png',
   },
   {
-    id: 'center',
-    nombre: 'Upway Center',
-    href: '/center',
-    loginHref: '/login?segment=center',
+    id: 'odontologia',
+    nombre: 'Upway Odontología',
+    href: '/odontologia',
+    loginHref: '/login?segment=odontologia',
     insignia: false,
-    imagen: '/center-upway.png',
+    imagen: '/hero-doctora.png',
   },
   {
-    id: 'inmobiliaria',
-    nombre: 'Upway Inmobiliarias',
-    href: '/inmobiliarias',
-    loginHref: '/login?segment=inmobiliaria',
+    id: 'veterinarias',
+    nombre: 'Upway Veterinarias',
+    href: '/veterinarias',
+    loginHref: '/login?segment=veterinarias',
     insignia: false,
-    imagen: '/inmo-upway.png',
+    imagen: '/hero-doctora.png',
   },
 ];
 
@@ -450,8 +450,8 @@ export default function Home() {
             <nav className="hidden md:flex items-center gap-[14px] text-[13px] font-medium text-[#31547f] lg:gap-[22px] xl:gap-[30px]">
             <a href="#capacidad" className="hover:text-[#103a77] transition">Solución</a>
             <Link href="/salud" className="hover:text-[#103a77] transition">Health</Link>
-            <Link href="/center" className="hover:text-[#103a77] transition">Center</Link>
-            <Link href="/inmobiliarias" className="hover:text-[#103a77] transition">Inmobiliaria</Link>
+            <Link href="/odontologia" className="hover:text-[#103a77] transition">Odontología</Link>
+            <Link href="/veterinarias" className="hover:text-[#103a77] transition">Veterinarias</Link>
             <a href="#por-que" className="hover:text-[#103a77] transition">Beneficios</a>
             <Link href="/precios" className="hover:text-[#103a77] transition">Precios</Link>
             <a href="#contacto" className="hover:text-[#103a77] transition">Contacto</a>
@@ -467,16 +467,16 @@ export default function Home() {
                 Health
               </Link>
               <Link
-                href="/center"
+                href="/odontologia"
                 className="rounded-full border border-[#0ba9a9] bg-white px-2.5 py-[7px] text-[10px] font-bold text-[#0d3168]"
               >
-                Center
+                Odontología
               </Link>
               <Link
-                href="/inmobiliarias"
+                href="/veterinarias"
                 className="rounded-full border border-[#0ba9a9] bg-white px-2.5 py-[7px] text-[10px] font-bold text-[#0d3168]"
               >
-                Inmobiliaria
+                Veterinarias
               </Link>
             </div>
             {/* <a
@@ -659,8 +659,8 @@ export default function Home() {
             </h1>
             <p className="text-[16px] leading-[1.65] text-[#49698f] max-w-[600px]">
               Una inteligencia artificial con voz que responde tu línea 24/7: entiende lo que le piden, agenda sobre tu
-              disponibilidad real y entrega el dato estructurado a tu sistema. Funciona en salud, en servicio técnico y
-              en inmobiliaria, con las reglas de cada una.
+              disponibilidad real y entrega el dato estructurado a tu sistema. Funciona en salud, odontología y
+              veterinarias, con las reglas de cada una.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 my-[26px]">
               <a
@@ -907,7 +907,7 @@ export default function Home() {
           <div className="max-w-[1320px] mx-auto text-center">
             <div className="text-[#0ba9a9] font-bold text-[13px] mb-[17px]">Elige tu vertical</div>
             <h2 className="font-display text-[35px] leading-[1.12] tracking-[-1.5px] mb-[18px] font-extrabold text-[#0d3168]">
-              La misma inteligencia, tres operaciones distintas.
+              La misma inteligencia, enfocada en salud.
             </h2>
             <p className="text-[#55718f] leading-[1.7] max-w-[760px] mx-auto">
               Cada vertical habla del problema que resuelve y del sistema al que le entrega el dato, con sus propios

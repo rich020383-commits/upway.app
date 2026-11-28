@@ -69,8 +69,8 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5 text-sm">
               <li><Link href="/salud" className="hover:text-blue-400 transition-colors">Clínicas y Salud</Link></li>
-              <li><Link href="/center" className="hover:text-blue-400 transition-colors">Call Center</Link></li>
-              <li><Link href="/inmobiliarias" className="hover:text-blue-400 transition-colors">Inmobiliarias</Link></li>
+              <li><Link href="/odontologia" className="hover:text-blue-400 transition-colors">Odontología</Link></li>
+              <li><Link href="/veterinarias" className="hover:text-blue-400 transition-colors">Veterinarias</Link></li>
             </ul>
           </div>
           <div className="space-y-4">
@@ -95,6 +95,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm pb-8">
           <p>© {new Date().getFullYear()} {LEGAL_ENTITY} Todos los derechos reservados.</p>
           <p className="text-slate-500">Hecho en Bogotá, Colombia</p>
+          <p className="text-slate-500 text-[10px]">También operamos en centros de servicio e inmobiliarias.</p>
         </div>
       </div>
     </footer>
