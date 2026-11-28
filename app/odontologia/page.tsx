@@ -25,19 +25,19 @@ import {
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Sophie para odontologÃ­a â€” atiende, califica y agenda citas dentales 24/7 | Upway',
+  title: 'Sophie para Odontología â€” atiende, califica y agenda citas dentales 24/7 | Upway',
   description:
-    'Sophie contesta las llamadas de tu consultorio odontolÃ³gico 24/7, califica al paciente, agenda la cita sobre tu agenda real y hace seguimiento. Datos conformes y auditables, listos para tu historia clÃ­nica digital.',
+    'Sophie contesta las llamadas de tu consultorio odontológico 24/7, califica al paciente, agenda la cita sobre tu agenda real y hace seguimiento. Datos conformes y auditables, listos para tu historia clÃ­nica digital.',
   keywords: [
     'agente de voz dental',
-    'IA para odontologÃ­a',
+    'IA para Odontología',
     'contestar llamadas consultorio dental',
     'agendar citas dentales automÃ¡ticamente',
-    'calificaciÃ³n de pacientes odontologÃ­a',
+    'calificaciÃ³n de pacientes Odontología',
   ],
   alternates: { canonical: '/odontologia' },
   openGraph: {
-    title: 'Sophie para odontologÃ­a â€” atiende, califica y agenda citas dentales 24/7',
+    title: 'Sophie para Odontología â€” atiende, califica y agenda citas dentales 24/7',
     description:
       'Agente de voz con IA que contesta a tus pacientes 24/7, califica con tus criterios, agenda la cita y deja el dato listo y auditable para tu equipo.',
     url: '/odontologia',
@@ -76,7 +76,7 @@ const capacidad = [
   },
   {
     title: 'Califica el motivo de consulta',
-    text: 'Toma tipo de tratamiento (limpieza, ortodoncia, implante, urgencia), disponibilidad y urgencia segÃºn los criterios que tÃº definas, antes de pasar el dato a la recepciÃ³n.',
+    text: 'Toma tipo de tratamiento (limpieza, ortodoncia, implante, urgencia), disponibilidad y urgencia según los criterios que tÃº definas, antes de pasar el dato a la recepciÃ³n.',
     icon: FileText,
   },
   {
@@ -105,7 +105,7 @@ const casos = [
   { de: 'Dolor de muela a las 11 p. m.', a: 'Cita de urgencia agendada para maÃ±ana' },
   { de: 'Consulta por limpieza', a: 'Paciente calificado con tipo de tratamiento y hora' },
   { de: 'Paciente que no confirma', a: 'Cita reagendada sin fricciÃ³n' },
-  { de: 'Pregunta por implantes', a: 'Ficha lista para el odontÃ³logo' },
+  { de: 'Pregunta por implantes', a: 'Ficha lista para el odontólogo' },
 ];
 
 const captura = [
@@ -148,7 +148,7 @@ const panelDatos = [
 
 const aporte = [
   {
-    title: 'NingÃºn paciente se queda sin respuesta',
+    title: 'Ningún paciente se queda sin respuesta',
     text: 'Cada llamada entrante se atiende, a cualquier hora y en temporada alta.',
   },
   {
@@ -156,7 +156,7 @@ const aporte = [
     text: 'ConfirmaciÃ³n y recordatorios sobre la misma agenda, sin llamadas manuales del equipo.',
   },
   {
-    title: 'El odontÃ³logo llega con contexto',
+    title: 'El odontólogo llega con contexto',
     text: 'Motivo, tratamiento y urgencia ya estÃ¡n escritos antes del primer contacto humano.',
   },
   {
@@ -170,7 +170,7 @@ const aporte = [
 ];
 
 const segmentos = [
-  { title: 'OdontologÃ­a general', icon: Home },
+  { title: 'Odontología general', icon: Home },
   { title: 'Ortodoncia', icon: MapPin },
   { title: 'ImplantologÃ­a', icon: Handshake },
   { title: 'EstÃ©tica dental', icon: LayoutDashboard },
@@ -196,7 +196,7 @@ export default function OdontologiaPage() {
               />
             </span>
             <span className="hidden text-[13px] font-bold tracking-[-0.4px] text-[#0ba9a9] sm:inline">
-              OdontologÃ­a
+              Odontología
             </span>
           </Link>
           <div className="flex items-center gap-2">
@@ -228,16 +228,16 @@ export default function OdontologiaPage() {
         <section className="relative bg-[radial-gradient(circle_at_80%_20%,_#e8fbfa,_transparent_45%)] pb-[35px] pt-[45px] md:pb-[45px] md:pt-[70px]">
           <div className="max-w-[860px]">
             <div className="mb-[17px] inline-flex items-center gap-2 rounded-full border border-[#bfe9e6] bg-[#effbfa] px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#0d8a88]">
-              Sophie Â· Empleado Digital de voz Â· OdontologÃ­a
+              Sophie · Empleado Digital de voz · Odontología
             </div>
             <h1 className="font-display text-[35px] font-extrabold leading-[1.06] tracking-[-2px] md:text-[52px] md:tracking-[-2.6px]">
-              NingÃºn paciente de tu consulta se queda sin responder.{' '}
+              Ningún paciente de tu consulta se queda sin responder.{' '}
               <em className="not-italic text-[#11b4b0]">Atiende, califica y agenda citas dentales.</em>
             </h1>
             <p className="mt-[22px] max-w-[720px] text-[16px] leading-[1.65] text-[#49698f]">
-              Sophie contesta las llamadas de tu consultorio odontolÃ³gico 24/7, califica al paciente con los criterios que
+              Sophie contesta las llamadas de tu consultorio odontológico 24/7, califica al paciente con los criterios que
               tÃº definas, agenda la cita sobre tu agenda real â€”mientras habla aparta el horarioâ€” y hace seguimiento hasta
-              dejar el dato listo para tu equipo. Cuando el caso lo pide, escala al odontÃ³logo con todo el contexto.
+              dejar el dato listo para tu equipo. Cuando el caso lo pide, escala al odontólogo con todo el contexto.
             </p>
             <div className="my-[26px] flex flex-col gap-3 sm:flex-row">
               <Link
@@ -258,7 +258,7 @@ export default function OdontologiaPage() {
               <span className="flex items-center gap-1.5 text-[#0ba9a9]"><PhoneCall className="h-3.5 w-3.5" /> Voz IA 24/7</span>
               <span className="flex items-center gap-1.5 text-[#0ba9a9]"><CalendarCheck2 className="h-3.5 w-3.5" /> Agenda sobre tu consulta</span>
               <span className="flex items-center gap-1.5 text-[#0ba9a9]"><ShieldCheck className="h-3.5 w-3.5" /> Datos conformes y auditables</span>
-              <span className="flex items-center gap-1.5 text-[#0ba9a9]"><UserCheck className="h-3.5 w-3.5" /> Escalamiento a tu odontÃ³logo</span>
+              <span className="flex items-center gap-1.5 text-[#0ba9a9]"><UserCheck className="h-3.5 w-3.5" /> Escalamiento a tu odontólogo</span>
             </div>
             <p className="mt-[22px] max-w-[720px] text-[13px] font-medium leading-[1.6] text-[#55718f]">
               ImplementaciÃ³n white-glove: Upway conecta la voz dedicada y la deja operando. TÃº no tocas consolas ni tokens.
@@ -427,13 +427,13 @@ export default function OdontologiaPage() {
                 <b className="text-[#0d3168]">Paciente:</b> MarÃ­a GÃ³mez
               </p>
               <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
-                <b className="text-[#0d3168]">Tratamiento:</b> Limpieza dental Â· <b className="text-[#0d3168]">Urgencia:</b> Esta semana
+                <b className="text-[#0d3168]">Tratamiento:</b> Limpieza dental · <b className="text-[#0d3168]">Urgencia:</b> Esta semana
               </p>
               <p className="my-[6px] rounded-[8px] border border-[#e8f0f8] bg-[#f7fbff] p-[7px_9px] text-[10px] text-[#31547f]">
                 <b className="text-[#0d3168]">TelÃ©fono:</b> +57 300 123 4567
               </p>
               <p className="my-[6px] rounded-[8px] border border-[#d7f5f2] bg-[#e7fbfa] p-[7px_9px] text-[10px] font-semibold text-[#0d8a88]">
-                âœ“ Cita agendada Â· jueves 10:00am Â· odontÃ³logo asignado
+                âœ“ Cita agendada · jueves 10:00am · odontólogo asignado
               </p>
             </div>
             <p className="mt-[12px] text-[11px] font-medium leading-[1.6] text-[#64809c]">
@@ -491,7 +491,7 @@ export default function OdontologiaPage() {
               <div>
                 <h3 className="mb-[8px] text-[13px] font-bold text-[#0d3168]">Basado en buenas prÃ¡cticas del sector dental</h3>
                 <p className="text-[12px] font-medium leading-[1.7] text-[#55718f]">
-                  Los principios de esta landing se basan en estÃ¡ndares de atenciÃ³n al paciente en odontologÃ­a: respuesta
+                  Los principios de esta landing se basan en estÃ¡ndares de atenciÃ³n al paciente en Odontología: respuesta
                   rÃ¡pida a urgencias, confirmaciÃ³n de citas para reducir inasistencias y trazabilidad del dato clÃ­nico
                   conforme a la Ley 1581 de protecciÃ³n de datos personales. Upway publicarÃ¡ resultados con datos reales de
                   sus clientes cuando los tenga.
@@ -517,7 +517,7 @@ export default function OdontologiaPage() {
             </h2>
             <p className="mt-[14px] max-w-[620px] text-[13px] font-medium leading-[1.7] text-white/85">
               CuÃ©ntanos tu consulta y te mostramos el flujo concreto: quÃ© responde Sophie, quÃ© agenda, cuÃ¡ndo escala a tu
-              odontÃ³logo y quÃ© queda registrado.
+              odontólogo y quÃ© queda registrado.
             </p>
             <div className="mt-[24px] flex flex-col gap-3 sm:flex-row">
               <Link
