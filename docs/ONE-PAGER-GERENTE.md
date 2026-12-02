@@ -47,11 +47,16 @@ Sophie es un agente de voz con IA que contesta llamadas 24/7, califica al pacien
 
 | Plan | Valor | Qué incluye |
 |------|-------|-------------|
-| **Piloto 30 días** | $1.800.000 COP | Configuración en 48 horas, minutos incluidos, número dedicado, agenda y reporte semanal. |
-| **Mensual (producción)** | $3.500.000 COP | Hasta 800 llamadas/mes, números telefónicos dedicados, minuto adicional a $2.800 COP. |
+| **Piloto 30 días** | **$819.000 COP** | Setup ($390.000) + Plan Consultorio / Clínica Vet ($429.000). Validación en 1 sede. |
+| **Paquete lanzamiento** | **$599.000 COP** | Oferta promocional solo para los primeros 5 clientes. |
+| **Mensual (producción)** | **$1.199.000 COP** | Plan Clínica Pro / Clínica Vet Pro: hasta 1.800 llamadas, 2 números dedicados, 5 simultáneas. |
 
 > **No cobramos por minuto, cobramos por llamada atendida.**  
 > Implementación única solo al activar; sin permanencia.
+
+**Add-ons:**
+- **Clon de voz:** $190.000/mes por sede (voz personalizada para tu marca).
+- **Minutos adicionales:** $690 COP/min (si superas tu plan).
 
 ---
 
@@ -60,7 +65,7 @@ Sophie es un agente de voz con IA que contesta llamadas 24/7, califica al pacien
 > **"Buenos días, soy [tu nombre], gerente de Barakah Tech Hub S.A.S., la sociedad detrás de Upway. Sophie es nuestro asistente virtual de voz que contesta llamadas 24/7, agenda citas y deja el dato auditable. ¿Le interesa que le enviemos el demo de 60 segundos o prefiere una llamada de 10 minutos con nuestro CTO para ver cómo se integra a su operación?"**
 
 Si preguntan precios:
-> **"El piloto de 30 días está en $1.800.000 y la operación mensual desde $3.500.000 hasta 800 llamadas. No hay permanencia."**
+> **"El piloto de 30 días está en $819.000 y la operación mensual desde $1.199.000 hasta 1.800 llamadas. No hay permanencia."**
 
 Si preguntan por datos de salud:
 > **"Upway actúa como Encargado del Tratamiento. La clínica es el Responsable. Todo conforme a la Ley 1581 de 2012, con DPA firmado."**
