@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, Phone } from 'lucide-react';
 import { withIVA } from '@/lib/health/plans';
 
 export const metadata: Metadata = {
@@ -167,6 +167,13 @@ export default function PreciosVeterinariasPage() {
             >
               Todas las verticales
             </Link>
+            <a
+              href="tel:+576019177737"
+              className="inline-flex items-center gap-2 rounded-full bg-[#0ba9a9] px-[18px] py-[10px] text-[12px] font-bold text-white shadow-md transition hover:bg-[#098582] md:px-[23px] md:text-[13px]"
+            >
+              <Phone className="h-3.5 w-3.5" />
+              Hablar con Sophie
+            </a>
             <Link
               href="/login?segment=veterinarias"
               className="inline-flex items-center gap-2 rounded-full bg-[#0c3775] px-[18px] py-[10px] text-[12px] font-bold text-white shadow-md transition hover:bg-[#092a5c] md:px-[23px] md:text-[13px]"
