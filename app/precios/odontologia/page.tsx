@@ -172,7 +172,7 @@ export default function PreciosOdontologiaPage() {
               className="inline-flex items-center gap-2 rounded-full bg-[#0ba9a9] px-[18px] py-[10px] text-[12px] font-bold text-white shadow-md transition hover:bg-[#098582] md:px-[23px] md:text-[13px]"
             >
               <Phone className="h-3.5 w-3.5" />
-              Hablar con Sophie
+              Ver muestra con Sophie
             </a>
             <Link
               href="/login?segment=odontologia"
