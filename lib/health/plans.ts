@@ -218,7 +218,7 @@ export const HEALTH_PLANS: HealthPlan[] = [
     name: 'Consultorio',
     target: ['consultorio', 'centro-medico'],
     tagline: 'Para empezar: no pierdas una llamada ni un dato.',
-    monthlyCOP: 429000,
+    monthlyCOP: 442000,
     setupCOP: 390000,
     includedMinutes: 600,
     includedNumbers: 1,
@@ -242,7 +242,7 @@ export const HEALTH_PLANS: HealthPlan[] = [
     name: 'Clinica Pro',
     target: ['clinica', 'centro-medico'],
     tagline: 'El caballo de batalla 24/7, sin desarrollo clinico.',
-    monthlyCOP: 1199000,
+    monthlyCOP: 1220000,
     setupCOP: 690000, // configuracion de sede: guion + catalogo de datos + pruebas
     includedMinutes: 1800,
     includedNumbers: 2,
