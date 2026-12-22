@@ -1,4 +1,4 @@
-import { PreciosSaludUnificado } from './_components/precios-salud';
+import { PreciosSaludUnificado } from '../_components/precios-salud';
 
 export const metadata = {
   title: 'Planes y precios Upway - Salud | Upway',
