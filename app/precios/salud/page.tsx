@@ -1,4 +1,4 @@
-import { redirect } from 'next/navigation';
+import { PreciosSaludUnificado } from './_components/precios-salud';
 
 export const metadata = {
   title: 'Planes y precios Upway - Salud | Upway',
@@ -7,5 +7,5 @@ export const metadata = {
 };
 
 export default function PreciosSaludPage() {
-  redirect('/precios');
+  return <PreciosSaludUnificado />;
 }
