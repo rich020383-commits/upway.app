@@ -214,8 +214,8 @@ export function simulateRecarga(recargaCOP: number, includedMinutes: number, inc
 
 export const HEALTH_PLANS: HealthPlan[] = [
   {
-    id: 'clinica-vet',
-    name: 'Clínica 300',
+    id: 'consultorio-300',
+    name: 'Consultorio 300',
     target: ['consultorio', 'centro-medico', 'clinica'],
     tagline: 'Para empezar: atiende sin perder una llamada.',
     monthlyCOP: 243000,
