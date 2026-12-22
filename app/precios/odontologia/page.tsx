@@ -102,12 +102,12 @@ function PlanCard({ plan, featured = false }: { plan: Plan; featured?: boolean }
         </div>
       )}
       <h3 className="font-display text-[20px] font-extrabold tracking-[-0.5px]">{plan.name}</h3>
-      <p className={`mt-1 text-[12px] leading-[1.6] ${featured ? 'text-white/80' : 'text-[#55718f]'}`}>{plan.tagline}</p>
+      <p className={`mt-1 text-[12px] leading-[1.6] ${featured ? 'text-white/80' : 'text-[#1a1a1a]'}`}>{plan.tagline}</p>
       <div className="mt-[18px] flex items-baseline gap-2">
         <span className="font-display text-[30px] font-extrabold tracking-[-1px]">{cop(withIVA(plan.monthlyCOP))}</span>
-        <span className={`text-[12px] font-semibold ${featured ? 'text-white/70' : 'text-[#7b93ab]'}`}>/mes</span>
+        <span className={`text-[12px] font-semibold ${featured ? 'text-white/70' : 'text-[#3a3a3a]'}`}>/mes</span>
       </div>
-      <p className={`mt-1 text-[11px] ${featured ? 'text-white/60' : 'text-[#7b93ab]'}`}>
+      <p className={`mt-1 text-[11px] ${featured ? 'text-white/60' : 'text-[#3a3a3a]'}`}>
         IVA 19% incluido · base sin IVA {cop(plan.monthlyCOP)}
       </p>
       {plan.setupCOP > 0 && (
@@ -139,7 +139,7 @@ function PlanCard({ plan, featured = false }: { plan: Plan; featured?: boolean }
           </li>
         ))}
       </ul>
-      <p className={`mt-[14px] text-[11px] italic ${featured ? 'text-white/70' : 'text-[#7b93ab]'}`}>{plan.bestFor}</p>
+      <p className={`mt-[14px] text-[11px] italic ${featured ? 'text-white/70' : 'text-[#3a3a3a]'}`}>{plan.bestFor}</p>
       <Link
         href="/login?segment=odontologia"
         className={`mt-[20px] inline-flex items-center justify-center gap-2 rounded-full px-[20px] py-[13px] text-[13px] font-bold transition ${featured ? 'bg-white text-[#0c3775] hover:-translate-y-0.5' : 'bg-[#0c3775] text-white hover:bg-[#092a5c]'}`}
@@ -187,7 +187,7 @@ export default function PreciosOdontologiaPage() {
             Planes de voz IA para odontología.{' '}
             <em className="not-italic text-[#11b4b0]">Consultorios, clínicas dentales y urgencias.</em>
           </h1>
-          <p className="mt-[18px] max-w-[720px] text-[15px] leading-[1.65] text-[#49698f]">
+          <p className="mt-[18px] max-w-[720px] text-[15px] leading-[1.65] text-[#1a1a1a]">
             Cada plan incluye minutos de voz con el agente, números telefónicos dedicados, agenda de citas dentales y
             trazabilidad del dato conforme a la Ley 1581. Implementación única solo al activar; sin permanencia.
           </p>
@@ -209,7 +209,7 @@ export default function PreciosOdontologiaPage() {
               </span>
               <div>
                 <h3 className="mb-[8px] text-[13px] font-bold text-[#0d3168]">Sobre los precios</h3>
-                <p className="text-[12px] font-medium leading-[1.7] text-[#55718f]">
+                <p className="text-[12px] font-medium leading-[1.7] text-[#1a1a1a]">
                   Los valores se expresan en pesos colombianos (COP) con IVA del 19% incluido. Los minutos de voz se
                   consumen sobre la infraestructura de telefonía (Telnyx); el minuto adicional se cobra solo si se
                   supera el plan contratado. La implementación única cubre la conexión de tu número y la configuración
