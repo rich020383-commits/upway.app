@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
+import { withIVA } from '@/lib/health/plans';
 
 export const metadata: Metadata = {
   title: 'Precios Odontología — Planes de voz IA para consultorios dentales | Upway',
@@ -10,7 +11,6 @@ export const metadata: Metadata = {
 };
 
 const cop = (n: number) => `$${n.toLocaleString('es-CO')}`;
-const withIVA = (n: number) => Math.round(n * 1.19);
 
 type Plan = {
   id: string;
@@ -64,44 +64,6 @@ const PLANES: Plan[] = [
       'Minuto adicional $690 COP',
     ],
     bestFor: 'Clínicas dentales con varios odontólogos.',
-  },
-  {
-    id: 'red-dental-plus',
-    name: 'Red Dental Plus',
-    tagline: 'Redes de 3-5 sedes',
-    monthlyCOP: 4890000,
-    setupCOP: 1290000,
-    includedMinutes: 8000,
-    includedNumbers: 4,
-    concurrentCalls: 20,
-    overageCOP: 690,
-    features: [
-      '4 números telefónicos dedicados',
-      '8.000 min/mes + minuto adicional $690 COP',
-      'Hasta 20 simultáneas (capacidad ampliada)',
-      'Export del dato conforme: API, webhook o CSV',
-      'SLA + auditoría de llamadas',
-    ],
-    bestFor: 'Redes dentales de 3 a 5 sedes.',
-  },
-  {
-    id: 'red-dental-enterprise',
-    name: 'Red Dental Enterprise',
-    tagline: 'Grandes cadenas / EPS',
-    monthlyCOP: 14490000,
-    setupCOP: 2400000,
-    includedMinutes: 25000,
-    includedNumbers: 8,
-    concurrentCalls: 60,
-    overageCOP: 690,
-    features: [
-      '8 números telefónicos dedicados',
-      '25.000 min/mes + minuto adicional $690 COP',
-      'Hasta 60 simultáneas (capacidad ampliada)',
-      'Soporte dedicado + SLA',
-      'Export del dato conforme (API/webhook/CSV)',
-    ],
-    bestFor: 'Grandes cadenas dentales o EPS.',
   },
 ];
 
