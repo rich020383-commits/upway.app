@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
+import { VolverAtras } from './volver-atras';
 import { ALL_HEALTH_PLANS, formatCOP } from '@/lib/health/plans-enterprise';
 import {
   withIVA,
@@ -107,6 +108,7 @@ export function PreciosSaludUnificado() {
             <Link href="/precios/inmobiliarias" className="hover:text-[#0d3168] transition">Inmobiliaria</Link>
             <Link href="/precios/center" className="hover:text-[#0d3168] transition">Center</Link>
           </nav>
+          <VolverAtras />
         </div>
       </header>
 
